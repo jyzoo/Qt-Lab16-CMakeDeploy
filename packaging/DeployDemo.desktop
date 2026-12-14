@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=DeployDemo
+Comment=Учебная проверка развёртывания Qt
+Exec=DeployDemo
+Icon=app
+Categories=Utility;
+Terminal=false
